@@ -30,7 +30,6 @@ const khushnud = {
   role: "Frontend Developer",
   location: "Uzbekistan 🇺🇿",
   stack: ["React", "Next.js", "TypeScript", "Redux", "SCSS"],
-  currentlyBuilding: "Buy Your Mars 🪐: claim one of 1,000,000 pieces of Mars",
   learning: ["Payments integration", "Python", "Java"],
   askMeAbout: ["UI/UX", "Responsive layouts", "Component architecture"],
 };
@@ -48,7 +47,7 @@ const khushnud = {
 
 ---
 
-### 🚀 Featured project
+<!-- ### 🚀 Featured project
 
 <table>
   <tr>
@@ -65,7 +64,7 @@ const khushnud = {
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
     </td>
   </tr>
-</table>
+</table> -->
 
 ---
 
